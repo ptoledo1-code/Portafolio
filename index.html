@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Portafolio, hoja de vida - Paula Alejandra Toledo Duran</title>
+</head>
+<body>
+    <!--NAV-->
+    <nav class="navbar">
+        <div class="logo">Alejandra</div>
+        <ul class="menu">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#sobre">Sobre mi</a></li>
+            <li><a href="#servicio">servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="btn" href="#contacto">Contáctame</a>
+    </nav>
+
+    <!-- HERO / BANNER (imagen 1980x550 como background)-->
+     <header id="inicio" class="banner">
+        <div class="banner-texto"> 
+            <h1>Desbloquea tu potencial con diseño y creatividad</h1>
+            <p>Explora, aprende y crece</p>
+
+            <div class="cta-group">
+                <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+                <a class="btn-secundario" href="#sobre">Sobre mí</a>
+            </div>
+        </div>
+     </header>
+     <main>
+        <!--SOBRE YO-->
+        <section id="sobre" class="container panel">
+            <h2>Perfil</h2>
+      <p>
+        Persona responsable, organizada y comprometida con cumplimiento de objetivos. 
+        <br> Cuento con habilidades para la atención al cliente, la comunicación efectiva y el trabajo en equipo. 
+        <br>Me caracterizo por la disciplina, la capacidad de escucha y la facilidad para adaptarme a nuevos entornos, siempre orientada a obtener buenos resultados.
+      </p>
+        </section>
+
+<!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis Servicios</h2>
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Diseño Web</h3>
+          <p>Desarrollo sitios modernos y adaptativos con HTML, CSS y buenas prácticas de accesibilidad.</p>
+        </article>
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construyo identidades visuales coherentes y memorables con guías de estilo completas.</p>
+        </article>
+        <article class="card">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias visuales que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+    
+<!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML &amp; CSS</td>
+            <td>Principiante</td>
+            <td>2 años</td>
+          </tr>
+          <tr>
+            <td>Photoshop</td>
+            <td>Intermedio</td>
+            <td>2 años</td>
+          </tr>
+          <tr>
+            <td>UX/UI Design</td>
+            <td>Principiante</td>
+            <td>2 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+         <iframe src="https://www.behance.net/embed/project/245282223?ilo0=1" height="300" width="300" allowfullscreen lazyload frameborder="0" allow="clipboard-write" refererPolicy="strict-origin-when-cross-origin"></iframe>
+          <div class="card-content">
+            <h3>Proyecto 1 – Interestellar</h3>
+            <ol>
+              <li>Poster de Interestelar</li>
+              <li>Poster estilo pelicula</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <iframe src="https://www.behance.net/embed/project/245282317?ilo0=1" height="300" width="300" allowfullscreen lazyload frameborder="0" allow="clipboard-write" refererPolicy="strict-origin-when-cross-origin"></iframe>
+          <div class="card-content">
+            <h3>Proyecto 2 – Roger Federer</h3>
+            <ol>
+              <li>Poster de Roger Federer</li>
+              <li>Recordando la trayectoria de Roger</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <iframe src="https://www.behance.net/embed/project/245282371?ilo0=1" height="300" width="300" allowfullscreen lazyload frameborder="0" allow="clipboard-write" refererPolicy="strict-origin-when-cross-origin"></iframe>
+          <div class="card-content">
+            <h3>Proyecto 3 – Ryan Castro</h3>
+            <ol>
+              <li>Poster Ryan Castro</li>
+              <li>Cantante reconocido por su trayectoria</li>
+              <li>Poster estilo revista</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="https://www.facebook.com/share/16u2qE79Pu/" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="https://www.instagram.com/aleja.visual?igsh=MTk4Y2g1eXU5eTE5cw==" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="https://www.tiktok.com/@alejandra_duran10?_r=1&_t=ZS-94Rg2XziOSS" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="https://www.behance.net/paulaatoledod" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Paula Alejandra Toledo Duran. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+
+
+
